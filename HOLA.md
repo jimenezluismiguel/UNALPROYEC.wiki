@@ -1,0 +1,4 @@
+### El portafolio
+
+ de la empresa OPTIMUS MERCATUS PRODUCTIONS, tiene como objetivo recopilar toda la información detallada de los productos que se fabrican y comercializan, podemos observar que contiene la historia de la empresa, imágenes llamativas alusivas a los productos con sus respectivas características, información de precios y de contacto para adquirir los muñecos, camisetas y kits de madera.  
+Este portafolio se hace con el fin de informar y atraer a futuros clientes, se usan colores llamativos e imágenes divertidas de los productos, que capten la atención de los niños, cada pagina del portafolio esta enfocada en realizar una breve descripción del producto y adicional a eso incitar al comprador a que es la mejor opción para los niños en donde las manualidades harán que usen la imaginación, mejoren la creatividad, psicomotricidad, trabajo en equipo y concentración. También aprenderán los colores, formas y texturas. 
